@@ -1,4 +1,4 @@
-1.[Izveštaj] (#1izveštaj)
+1.[Izveštaj](#1izveštaj)
 
 ---
 
