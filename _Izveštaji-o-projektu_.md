@@ -1,10 +1,10 @@
-1. [Report](#1.Izveštaj)
-2. [Report](#2.Izveštaj)
+1. [Report](#1.Report)
+2. [Report](#2.Report)
 
 
 
 
-## 1.Izveštaj 
+## 1.Report
 
 U prvoj fazi projekta inicijalizovao sam osnovne parametre GL/glut. Postavio kameru, podesio osvetljenje.
 Takođe postavio sam osnovnu ploču duž koje će se figurica(za sad samo loptica) kretati, 
@@ -18,7 +18,7 @@ same ploče koja će kasnije predstavljati oznaku da je igrač prešao trenutni 
 nakon prelaska iz nivoa u nivo i ako uspem još nešto.
 
 
+---
 
-
-## 2.Izveštaj
+## 2.Report
 In progress..
