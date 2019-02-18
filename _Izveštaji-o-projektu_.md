@@ -1,10 +1,10 @@
-1. [Report](#1.Report)
-2. [Report](#2.Report)
+1. [Report](#prvi)
+2. [Report](#drugi)
 
 
 
 
-## 1.Report
+## 1.Report {#prvi}
 
 U prvoj fazi projekta inicijalizovao sam osnovne parametre GL/glut. Postavio kameru, podesio osvetljenje.
 Takođe postavio sam osnovnu ploču duž koje će se figurica(za sad samo loptica) kretati, 
@@ -20,5 +20,5 @@ nakon prelaska iz nivoa u nivo i ako uspem još nešto.
 
 ---
 
-## 2.Report
+## 2.Report {#drugi}
 In progress..
