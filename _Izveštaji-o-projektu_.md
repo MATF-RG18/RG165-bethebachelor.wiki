@@ -1,5 +1,5 @@
-1. [Izveštaj](1-Izveštaj)
-2. [Izveštaj](2-Izveštaj)
+1. [Izveštaj](1izveštaj)
+2. [Izveštaj](2izveštaj)
 
 
 
