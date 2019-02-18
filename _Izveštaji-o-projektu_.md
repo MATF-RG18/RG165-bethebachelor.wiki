@@ -1,4 +1,5 @@
 1. [Report](#1.Izveštaj:)
+2. [Report](#2.Izveštaj:)
 
 
 
@@ -15,3 +16,9 @@ same ploče koja će kasnije predstavljati oznaku da je igrač prešao trenutni 
 ![Prikaz](https://github.com/MATF-RG18/RG165-bethebachelor/raw/master/screenshots/1_report.png)
 >**TODO** za sledeći izveštaj: Korigovati potpuno nasumičnu promenu boja, zarad estetike. Dodati ubrzanje kretanja
 nakon prelaska iz nivoa u nivo i ako uspem još nešto.
+
+
+
+
+## 2.Izveštaj
+In progress..
