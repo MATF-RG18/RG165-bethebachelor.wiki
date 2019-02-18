@@ -11,5 +11,8 @@ implementirao osnovno kretanje duž ploče
 i obezbedio zabranu izlaska sa ploče kao automatski game over. Tokom kretanja se dešava nasumična promena boje
 same ploče koja će kasnije predstavljati oznaku da je igrač prešao trenutni nivo.
 
+### Trenutno stanje
+![pic1] (../screenshots/1_report.png)
+
 >**TODO** za sledeći izveštaj: Korigovati potpuno nasumičnu promenu boja, zarad estetike. Dodati ubrzanje kretanja
 nakon prelaska iz nivoa u nivo i ako uspem još nešto.
