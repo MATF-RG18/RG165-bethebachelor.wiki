@@ -1,6 +1,6 @@
 # Sadržaj 
-1.[Izveštaj](#1izveštaj)
-2.[Izveštaj] (#2izveštaj)
+1.[Izveštaj](#1izveštaj)  
+2.[Izveštaj](#2izveštaj)
 ---
 
 ## 1.izveštaj
@@ -22,6 +22,6 @@
 
 ## 2.izveštaj
 
--Implementirao sam najjednostavniji skok (sinusoidni)
--Omogućio 3 opcije za ugao kamere
+- Implementirao sam najjednostavniji skok (sinusoidni)
+- Omogućio 3 opcije za ugao kamere
 
