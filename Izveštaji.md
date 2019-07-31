@@ -1,6 +1,6 @@
 # Sadržaj 
 1.[Izveštaj](#1izveštaj)
-
+2.[Izveštaj] (#2izveštaj)
 ---
 
 ## 1.izveštaj
@@ -15,7 +15,13 @@
 ## Trenutno stanje
 ![](https://github.com/MATF-RG18/RG165-bethebachelor/raw/master/screenshots/1_report.png)
 
->**TODO** Za sledeću nedelju
+>**TODO** Za sledeći report
 >- Ograničiti potpuno nasumičnu promenu boja. Estetike radi.
 >- Dodati varijacije u kretanju u odnosu na nivo
 >- I jos po nešto
+
+## 2.izveštaj
+
+-Implementirao sam najjednostavniji skok (sinusoidni)
+-Omogućio 3 opcije za ugao kamere
+
