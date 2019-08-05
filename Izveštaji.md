@@ -28,6 +28,6 @@
 
 
 ## Treunutno stanje
-![](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/2_report.mp4)
+![>>>HERE<<<](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/2_report.mp4)
 
 >**TODO** Za sledeći report
