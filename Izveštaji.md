@@ -24,4 +24,10 @@
 
 - Implementirao sam najjednostavniji skok (sinusoidni)
 - Omogućio 3 opcije za ugao kamere
+- Popravio menjanje boja
 
+
+## Treunutno stanje
+![](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/2_report.mp4)
+
+>**TODO** Za sledeći report
