@@ -1,6 +1,7 @@
 # Sadržaj 
 1.[Izveštaj](#1izveštaj)  
-2.[Izveštaj](#2izveštaj)
+2.[Izveštaj](#2izveštaj)  
+3.[Izveštaj](#3izveštaj)
 ---
 
 ## 1.izveštaj
@@ -31,3 +32,19 @@
 [>>>HERE<<<](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/2_report.mp4)
 
 >**TODO** Za sledeći report
+>- Implementirati iscrtavanje tokena koje igrač treba da skuplja
+
+>- Zameniti kuglicu nečim smislenijim.
+
+
+## 3.izveštaj 
+
+- Implementirani tokeni.
+- Tokeni  se pojavljuju na način kao što se polažu ispiti iz jedne godine,
+doduše trenutno postoji bag.
+- Kuglica zamenjena trodimenzionalnim čiča glišom, koji ima zglob u karličnom i ramenom delu.
+- Implementirana i kolizija, ali neophodno je malo doraditi zarad preciznosti.
+
+
+## Treunutno stanje
+[>>>HERE<<<](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/3_report.mp4)
