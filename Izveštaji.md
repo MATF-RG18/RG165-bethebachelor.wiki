@@ -1,7 +1,9 @@
 # Sadržaj 
 1.[Izveštaj](#1izveštaj)  
 2.[Izveštaj](#2izveštaj)  
-3.[Izveštaj](#3izveštaj)
+3.[Izveštaj](#3izveštaj)  
+4.[Izveštaj](#4izveštaj)
+
 ---
 
 ## 1.izveštaj
@@ -48,3 +50,24 @@ doduše trenutno postoji bag.
 
 ## Treunutno stanje
 [>>>HERE<<<](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/3_report.mp4)
+
+>**TODO** Za sledeći report
+>- Dodati teksture, primarno.
+
+
+
+
+## 4.izveštaj 
+
+- Dodate slike profesora na tokene.
+- Popravljeno generisanje tokena, koje bilo primećeno tek nakon generisanja tekstura 
+- Popravljeno i generisanje tokena, jer se nije generisao pravilan broj tokena na svakom nivou.
+
+
+## Treunutno stanje
+[>>>HERE<<<](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/4_report.mp4)
+
+>**TODO** Za sledeći report
+>- Dodati podlogu.
+>- Popraviti bagove u kretanju.
+>- Dodati dug prema fakultetu.
