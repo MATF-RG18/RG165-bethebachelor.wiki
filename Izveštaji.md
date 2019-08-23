@@ -2,8 +2,8 @@
 1.[Izveštaj](#1izveštaj)  
 2.[Izveštaj](#2izveštaj)  
 3.[Izveštaj](#3izveštaj)  
-4.[Izveštaj](#4izveštaj)
-
+4.[Izveštaj](#4izveštaj)  
+5.[Izveštaj](#5izveštaj)
 ---
 
 ## 1.izveštaj
@@ -70,4 +70,23 @@ doduše trenutno postoji bag.
 >**TODO** Za sledeći report
 >- Dodati podlogu.
 >- Popraviti bagove u kretanju.
+>- Dodati dug prema fakultetu.
+
+
+
+## 5.izveštaj 
+
+- Dodata podloga.
+- Dodat Boban zastitnik (ali postoje bagovi).
+- Popravljeno klasicno kretanje.
+- Dodato racunanje duga
+
+
+## Treunutno stanje
+![](https://github.com/MATF-RG18/RG165-bethebachelor/blob/master/screenshots/5_report.png)
+
+>**TODO** Za sledeći report
+>- Popraviti Bobana
+>- Dodati startscreen i endscreen.
+>- Dokumentovati sve.
 >- Dodati dug prema fakultetu.
