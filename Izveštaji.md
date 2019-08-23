@@ -78,7 +78,7 @@ doduše trenutno postoji bag.
 
 - Dodata podloga.
 - Dodat Boban zastitnik (ali postoje bagovi).
-- Popravljeno klasicno kretanje.
+- Popravljeno klasicno kretanje, ubrzavanje sa svakim nivoom i dodato dugme za rucno ubrzanje.
 - Dodato racunanje duga
 
 
