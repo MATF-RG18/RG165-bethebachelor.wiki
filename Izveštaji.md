@@ -3,7 +3,8 @@
 2.[Izveštaj](#2izveštaj)  
 3.[Izveštaj](#3izveštaj)  
 4.[Izveštaj](#4izveštaj)  
-5.[Izveštaj](#5izveštaj)
+5.[Izveštaj](#5izveštaj)  
+6.[Izveštaj](#6izveštaj)
 ---
 
 ## 1.izveštaj
@@ -90,3 +91,16 @@ doduše trenutno postoji bag.
 >- Dodati startscreen i endscreen.
 >- Dokumentovati sve.
 >- Dodati dug prema fakultetu.
+
+
+
+## 6.izveštaj 
+
+- Dodata početna i završna scena 
+- Popravljeno sve vezano za Bobana, implementiran gladak silazak sa grede
+- Dodat dug
+- Dodati komentari i sređen kod.
+
+## Treunutno stanje
+[>>>HERE<<<](https://drive.google.com/file/d/1RXX4rQVw5KtQKrlKDO-rNT1FHkWmau-L/view?usp=sharing)
+
